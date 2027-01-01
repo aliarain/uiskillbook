@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import retiredSkills from "./content/retired-skills.json";
 
 const nextConfig: NextConfig = {
   // The Siteplane UI component entries live in the skills catalog and their
@@ -11,6 +12,12 @@ const nextConfig: NextConfig = {
       { source: "/api/docs", destination: "/api-docs", permanent: true },
       { source: "/skills.json", destination: "/skills/registry.json", permanent: true },
       { source: "/api/openapi.json", destination: "/openapi.json", permanent: true },
+      // Skills their authors removed, mapped to the category each was listed in.
+      ...Object.entries(retiredSkills).map(([slug, category]) => ({
+        source: `/skills/${slug}`,
+        destination: `/skills/category/${category}`,
+        permanent: true,
+      })),
     ];
   },
   // `<page>.md` serves the page's Markdown source, as many agents expect.

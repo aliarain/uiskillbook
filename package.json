@@ -10,6 +10,7 @@
     "lint": "eslint",
     "generate:siteplane": "node scripts/generate-siteplane-skills.mjs",
     "check:siteplane": "node scripts/check-siteplane-overlap.mjs",
+    "check:links": "node scripts/check-skill-links.mjs",
     "build:cli": "node packages/cli/build.mjs",
     "import:writing": "node scripts/import-writing-skills.mjs"
   },
