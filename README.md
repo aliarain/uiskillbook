@@ -135,6 +135,10 @@ the source and offer a "Copy for agent" prompt that points an agent at the raw f
 directly, the same way UI Skillbook's own agent-discovery routes work. Skills
 sourced this way are marked **External** wherever they're listed.
 
+Authors move and delete skills, so run `npm run check:links` now and then. Fix the source of
+a skill that moved. For one that is gone, remove the entry and add its slug and category to
+`content/retired-skills.json`, which redirects the old page.
+
 ## Adding a skill
 
 Two ways in:

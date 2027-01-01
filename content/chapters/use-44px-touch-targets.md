@@ -8,7 +8,7 @@ minutes: 4
 skills:
   - pressed-button-feedback
   - accessible-focus-states
-  - fixing-accessibility
+  - better-accessibility
 ---
 
 A fingertip covers roughly 40–50px on a phone screen. Controls smaller than that cause missed taps, accidental taps on the neighbour, and frustration that people blame on themselves. Apple's guidelines ask for 44pt, Material asks for 48dp, and WCAG 2.2 sets a 24px minimum.

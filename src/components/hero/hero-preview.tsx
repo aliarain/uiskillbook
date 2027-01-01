@@ -20,7 +20,7 @@ const FEATURED: { slug: string; topic?: string }[] = [
   { slug: "vercel-labs-web-design-guidelines", topic: "Web design" },
   { slug: "accessibility" },
   { slug: "better-typography" },
-  { slug: "emilkowalski-animate" },
+  { slug: "improve-animations" },
   { slug: "better-colors", topic: "Color" },
   { slug: "shadcn" },
 ];
