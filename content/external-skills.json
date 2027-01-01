@@ -7654,5 +7654,82 @@
       "result": "pass",
       "issue": "https://github.com/aliarain/uiskillbook/issues/1"
     }
+  },
+  {
+    "slug": "cinematic-ui",
+    "title": "Cinematic UI",
+    "description": "Plan a landing page or app the way a film is made: pick one visual rule, storyboard the scroll, build on a GSAP and Three.js kit, then check rendered frames on desktop and phone. Some scripts need Playwright, ffmpeg or Blender.",
+    "author": {
+      "name": "akseolabs-seo",
+      "url": "https://github.com/akseolabs-seo"
+    },
+    "source": {
+      "repository": "https://github.com/akseolabs-seo/cinematic-ui/blob/2677f4ed16a10b1f278ba68a1eeacad74823bc4e/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/akseolabs-seo/cinematic-ui/2677f4ed16a10b1f278ba68a1eeacad74823bc4e/SKILL.md"
+    },
+    "categories": [
+      "motion",
+      "visual"
+    ],
+    "agents": [
+      "universal"
+    ],
+    "tasks": [
+      "landing-page",
+      "animation"
+    ],
+    "tags": [
+      "scrollytelling",
+      "gsap",
+      "threejs"
+    ],
+    "version": "2.11.0",
+    "updated_at": "2027-01-02",
+    "license": "MIT",
+    "external": true,
+    "review": {
+      "commit": "2677f4ed16a10b1f278ba68a1eeacad74823bc4e",
+      "date": "2027-01-02",
+      "result": "pass",
+      "issue": "https://github.com/aliarain/uiskillbook/issues/16"
+    }
+  },
+  {
+    "slug": "akii-schema-markup",
+    "title": "Schema Markup",
+    "description": "Write, audit and validate Schema.org JSON-LD for one page from its visible content, without inventing ratings, prices or dates, and ask before writing it into the source.",
+    "author": {
+      "name": "akii-technologies-ltd",
+      "url": "https://github.com/akii-technologies-ltd"
+    },
+    "source": {
+      "repository": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8/skills/schema-markup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8/skills/schema-markup/SKILL.md"
+    },
+    "categories": [
+      "writing"
+    ],
+    "agents": [
+      "universal"
+    ],
+    "tasks": [
+      "landing-page",
+      "other"
+    ],
+    "tags": [
+      "seo",
+      "structured-data",
+      "json-ld"
+    ],
+    "version": "1.0.0",
+    "updated_at": "2027-01-02",
+    "license": "MIT",
+    "external": true,
+    "review": {
+      "commit": "1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8",
+      "date": "2027-01-02",
+      "result": "pass",
+      "issue": "https://github.com/aliarain/uiskillbook/issues/17"
+    }
   }
 ]

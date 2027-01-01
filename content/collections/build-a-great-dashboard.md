@@ -7,6 +7,7 @@ skills:
   - data-table-scannability
   - navigation-active-states
   - empty-state-design
+  - loading-state-design
   - color-contrast-for-taste
 ---
 

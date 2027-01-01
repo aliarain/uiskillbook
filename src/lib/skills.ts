@@ -181,7 +181,8 @@ const SKILLS_CLI_AGENTS: { slug: AgentSlug; cli: string; label: string }[] = [
 /** Copy-paste install prompts, one per supported agent. */
 export function installTargets(skill: Skill) {
   const repo = skillRepo(skill);
-  const skillDir = skill.source?.repository?.match(/\/([^/]+)\/SKILL\.md$/i)?.[1];
+  // Skips `blob/<ref>/`, so a SKILL.md at the repo root gives no folder name rather than the ref.
+  const skillDir = skill.source?.repository?.match(/\/blob\/[^/]+\/(?:.+\/)?([^/]+)\/SKILL\.md$/i)?.[1];
 
   if (!skill.external || !repo) {
     return [
